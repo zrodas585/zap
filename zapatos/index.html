@@ -1,0 +1,50 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pasos Studio — Catálogo Dinámico</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>Pasos Studio</h1>
+      <p>Catálogo y carrusel dinámico · 6°2</p>
+    </div>
+    <div class="header-acciones">
+      <button type="button" id="btn-tema">🌙 Noche</button>
+      <a href="../index.html" class="volver">← Volver al portfolio</a>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="carrusel-box">
+      <img id="prod-imagen" src="" alt="Producto del carrusel" />
+      <div class="slide-info">
+        <span id="contador" class="contador">1 / 6</span>
+        <h2 id="prod-nombre"></h2>
+        <p id="prod-descripcion"></p>
+        <p id="prod-precio" class="precio"></p>
+        <div class="slide-botones">
+          <button type="button" id="btn-carrito" class="btn-carrito">🛒 Agregar al carrito</button>
+        </div>
+        <div class="carrusel-controles">
+          <button type="button" id="btn-prev">← Anterior</button>
+          <button type="button" id="btn-next">Siguiente →</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="filtro-bar">
+      <button type="button" class="filtro-btn activo" data-cat="todos">Todos</button>
+      <button type="button" class="filtro-btn" data-cat="folclore">Folclore</button>
+      <button type="button" class="filtro-btn" data-cat="clasico">Clásico / Urbano</button>
+    </section>
+
+    <section class="grilla-modelos" id="grilla-modelos"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
